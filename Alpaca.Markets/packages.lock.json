@@ -84,9 +84,9 @@
       },
       "System.Net.Http.WinHttpHandler": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "DovV81863cTXxSRSMsbb5ghGT4ABuKxMGmQ59eP1DxFN1+9OdPFL8oEQ6NhybKTcjIo/oHJ8NwjHrgsF0HyqBw==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "bqZhhNJw+GROFqXDplLGnpE0HXuWSMI88jHNz1b66t+sgfpCnVkmIwZgVr/ErrtBTS+OvFCH7NXnBqTxnlqQAw==",
         "dependencies": {
           "Microsoft.Bcl.HashCode": "6.0.0",
           "System.Buffers": "4.6.1",
