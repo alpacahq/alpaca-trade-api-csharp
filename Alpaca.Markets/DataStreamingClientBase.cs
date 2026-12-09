@@ -190,7 +190,7 @@ internal abstract class DataStreamingClientBase<TConfiguration> :
                     return new JValue(reader.ReadInt64());
 
                 case MessagePackType.Float:
-                    return reader.NextCode == MessagePackCode.Float32
+                    return reader.TryPeek(out var floatCode) && floatCode == MessagePackCode.Float32
                         ? new JValue(reader.ReadSingle())
                         : new JValue(reader.ReadDouble());
 
@@ -198,13 +198,13 @@ internal abstract class DataStreamingClientBase<TConfiguration> :
                     return new JValue(reader.ReadBoolean());
 
                 case MessagePackType.Extension:
-                    var extHeader = reader.ReadExtensionFormatHeader();
-                    if (extHeader.TypeCode == ReservedMessagePackExtensionTypeCode.DateTime)
+                    var rawExtension = reader.ReadRaw();
+                    if (MessagePackPrimitives.TryReadTimestamp(rawExtension, out var timestamp, out _) == DecodeResult.Success)
                     {
-                        return new JValue(reader.ReadDateTime(extHeader));
+                        return new JValue(timestamp);
                     }
-                    onWarning.Invoke($"Ignored MessagePack data type Extension:{extHeader.TypeCode}");
-                    break;
+                    onWarning.Invoke("Ignored MessagePack data type Extension");
+                    return JValue.CreateNull();
 
                 default:
 #if NET8_0_OR_GREATER

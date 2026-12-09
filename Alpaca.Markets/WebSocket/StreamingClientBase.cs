@@ -183,8 +183,7 @@ internal abstract class StreamingClientBase<TConfiguration> : IStreamingClient
         var jsonString = textWriter.ToString();
         
         return Configuration.UseMessagePack
-            ? _webSocket.SendAsync(MessagePackSerializer.ConvertFromJson(
-                jsonString, cancellationToken: cancellationToken), cancellationToken)
+            ? _webSocket.SendAsync(MessagePackSerializer.ConvertFromJson(jsonString), cancellationToken)
             : _webSocket.SendAsync(jsonString, cancellationToken);
     }
 
