@@ -285,8 +285,8 @@
       },
       "System.IO.Pipelines": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "Bxi7ZSLsASDtvtbtY+4+6L57SnzoQoRuI75s7KCd+uNFarmLwOBPHhtZDgyR/tFeDcoJ2fxvvwV3anuDK5odeg==",
+        "resolved": "10.0.16",
+        "contentHash": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
         "dependencies": {
           "System.Buffers": "4.6.1",
           "System.Memory": "4.6.3",
@@ -378,7 +378,7 @@
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "Portable.System.DateTimeOnly": "[9.0.2, )",
-          "System.IO.Pipelines": "[10.0.15, )",
+          "System.IO.Pipelines": "[10.0.16, )",
           "System.Net.Http.WinHttpHandler": "[10.0.16, )",
           "System.Threading.Channels": "[10.0.15, )"
         }
@@ -658,8 +658,8 @@
       },
       "System.IO.Pipelines": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "Bxi7ZSLsASDtvtbtY+4+6L57SnzoQoRuI75s7KCd+uNFarmLwOBPHhtZDgyR/tFeDcoJ2fxvvwV3anuDK5odeg==",
+        "resolved": "10.0.16",
+        "contentHash": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
         "dependencies": {
           "System.Buffers": "4.6.1",
           "System.Memory": "4.6.3",
@@ -734,7 +734,7 @@
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "Portable.System.DateTimeOnly": "[9.0.2, )",
-          "System.IO.Pipelines": "[10.0.15, )",
+          "System.IO.Pipelines": "[10.0.16, )",
           "System.Threading.Channels": "[10.0.15, )"
         }
       }
@@ -967,8 +967,8 @@
       },
       "System.IO.Pipelines": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "Bxi7ZSLsASDtvtbtY+4+6L57SnzoQoRuI75s7KCd+uNFarmLwOBPHhtZDgyR/tFeDcoJ2fxvvwV3anuDK5odeg=="
+        "resolved": "10.0.16",
+        "contentHash": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
       },
       "System.Linq.AsyncEnumerable": {
         "type": "Transitive",
@@ -1009,7 +1009,7 @@
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "Portable.System.DateTimeOnly": "[9.0.2, )",
-          "System.IO.Pipelines": "[10.0.15, )",
+          "System.IO.Pipelines": "[10.0.16, )",
           "System.Threading.Channels": "[10.0.15, )"
         }
       }
@@ -1433,8 +1433,8 @@
       },
       "System.IO.Pipelines": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "Bxi7ZSLsASDtvtbtY+4+6L57SnzoQoRuI75s7KCd+uNFarmLwOBPHhtZDgyR/tFeDcoJ2fxvvwV3anuDK5odeg=="
+        "resolved": "10.0.16",
+        "contentHash": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
       },
       "System.Linq.AsyncEnumerable": {
         "type": "Transitive",
@@ -1452,7 +1452,7 @@
           "MessagePack": "[4.0.0, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
-          "System.IO.Pipelines": "[10.0.15, )",
+          "System.IO.Pipelines": "[10.0.16, )",
           "System.Threading.Channels": "[10.0.15, )"
         }
       }
