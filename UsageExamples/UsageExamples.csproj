@@ -31,6 +31,7 @@
     <PackageReference Include="Portable.System.DateTimeOnly" Version="9.0.2" />
     <PackageReference Include="System.Threading.Channels" Version="10.0.15" />
     <PackageReference Include="System.IO.Pipelines" Version="10.0.16" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
