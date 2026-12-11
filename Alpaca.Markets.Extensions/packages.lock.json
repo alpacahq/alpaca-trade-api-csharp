@@ -46,11 +46,11 @@
       },
       "Microsoft.Extensions.Http.Polly": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "Wk/uPCoGVJPtZE2gZDxfJ634OmPRU7eCIeWajnL4PkCuO2vr5iB0D5WqBDRIyXu5QX9Iy5FUqeAZzNNwrWjY3A==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "T6Ljflr/Xg2jxlH4w9iRAe2xN2fcBPXu8uN7uFxF93LbMhDDc4riADwSVC58d/YS7KLCu0sYEiL6hZiG4IHZug==",
         "dependencies": {
-          "Microsoft.Extensions.Http": "10.0.15",
+          "Microsoft.Extensions.Http": "10.0.16",
           "Polly": "7.2.4",
           "Polly.Extensions.Http": "3.0.0"
         }
@@ -429,11 +429,11 @@
       },
       "Microsoft.Extensions.Http.Polly": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "Wk/uPCoGVJPtZE2gZDxfJ634OmPRU7eCIeWajnL4PkCuO2vr5iB0D5WqBDRIyXu5QX9Iy5FUqeAZzNNwrWjY3A==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "T6Ljflr/Xg2jxlH4w9iRAe2xN2fcBPXu8uN7uFxF93LbMhDDc4riADwSVC58d/YS7KLCu0sYEiL6hZiG4IHZug==",
         "dependencies": {
-          "Microsoft.Extensions.Http": "10.0.15",
+          "Microsoft.Extensions.Http": "10.0.16",
           "Polly": "7.2.4",
           "Polly.Extensions.Http": "3.0.0"
         }
@@ -782,11 +782,11 @@
       },
       "Microsoft.Extensions.Http.Polly": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "Wk/uPCoGVJPtZE2gZDxfJ634OmPRU7eCIeWajnL4PkCuO2vr5iB0D5WqBDRIyXu5QX9Iy5FUqeAZzNNwrWjY3A==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "T6Ljflr/Xg2jxlH4w9iRAe2xN2fcBPXu8uN7uFxF93LbMhDDc4riADwSVC58d/YS7KLCu0sYEiL6hZiG4IHZug==",
         "dependencies": {
-          "Microsoft.Extensions.Http": "10.0.15",
+          "Microsoft.Extensions.Http": "10.0.16",
           "Polly": "7.2.4",
           "Polly.Extensions.Http": "3.0.0"
         }
@@ -1049,11 +1049,11 @@
       },
       "Microsoft.Extensions.Http.Polly": {
         "type": "Direct",
-        "requested": "[10.0.11, )",
-        "resolved": "10.0.11",
-        "contentHash": "DIxaTXWdbjRJihAIutpDIgPbpD9PwW8lW0EIawlNH4zs7coCgwPnd9rYlzXYkuKKphnjcKYlo6gXFeg6z15GLg==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "T6Ljflr/Xg2jxlH4w9iRAe2xN2fcBPXu8uN7uFxF93LbMhDDc4riADwSVC58d/YS7KLCu0sYEiL6hZiG4IHZug==",
         "dependencies": {
-          "Microsoft.Extensions.Http": "10.0.11",
+          "Microsoft.Extensions.Http": "10.0.16",
           "Polly": "7.2.4",
           "Polly.Extensions.Http": "3.0.0"
         }
@@ -1249,11 +1249,11 @@
       },
       "Microsoft.Extensions.Http.Polly": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "Wk/uPCoGVJPtZE2gZDxfJ634OmPRU7eCIeWajnL4PkCuO2vr5iB0D5WqBDRIyXu5QX9Iy5FUqeAZzNNwrWjY3A==",
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "T6Ljflr/Xg2jxlH4w9iRAe2xN2fcBPXu8uN7uFxF93LbMhDDc4riADwSVC58d/YS7KLCu0sYEiL6hZiG4IHZug==",
         "dependencies": {
-          "Microsoft.Extensions.Http": "10.0.15",
+          "Microsoft.Extensions.Http": "10.0.16",
           "Polly": "7.2.4",
           "Polly.Extensions.Http": "3.0.0"
         }
