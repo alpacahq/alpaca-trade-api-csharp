@@ -95,8 +95,8 @@
       },
       "MessagePack": {
         "type": "Transitive",
-        "resolved": "4.0.0",
-        "contentHash": "19yf1A4OnyYMhcen5HCf5dK9nSmLgblyNt2QHDfVhugev99CnH7aC3/CZAxxGMqckSTZPHktQfhI1JzVja71ag==",
+        "resolved": "4.1.1",
+        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
           "SerializerFoundation": "1.4.2",
@@ -374,7 +374,7 @@
       "alpaca.markets": {
         "type": "Project",
         "dependencies": {
-          "MessagePack": "[4.0.0, )",
+          "MessagePack": "[4.1.1, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "Portable.System.DateTimeOnly": "[9.0.2, )",
@@ -478,8 +478,8 @@
       },
       "MessagePack": {
         "type": "Transitive",
-        "resolved": "4.0.0",
-        "contentHash": "19yf1A4OnyYMhcen5HCf5dK9nSmLgblyNt2QHDfVhugev99CnH7aC3/CZAxxGMqckSTZPHktQfhI1JzVja71ag==",
+        "resolved": "4.1.1",
+        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
           "SerializerFoundation": "1.4.2",
@@ -730,7 +730,7 @@
       "alpaca.markets": {
         "type": "Project",
         "dependencies": {
-          "MessagePack": "[4.0.0, )",
+          "MessagePack": "[4.1.1, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "Portable.System.DateTimeOnly": "[9.0.2, )",
@@ -815,8 +815,8 @@
       },
       "MessagePack": {
         "type": "Transitive",
-        "resolved": "4.0.0",
-        "contentHash": "19yf1A4OnyYMhcen5HCf5dK9nSmLgblyNt2QHDfVhugev99CnH7aC3/CZAxxGMqckSTZPHktQfhI1JzVja71ag==",
+        "resolved": "4.1.1",
+        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
         "dependencies": {
           "SerializerFoundation": "1.4.2",
           "System.Collections.Immutable": "8.0.0",
@@ -1005,7 +1005,7 @@
       "alpaca.markets": {
         "type": "Project",
         "dependencies": {
-          "MessagePack": "[4.0.0, )",
+          "MessagePack": "[4.1.1, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "Portable.System.DateTimeOnly": "[9.0.2, )",
@@ -1066,8 +1066,8 @@
       },
       "MessagePack": {
         "type": "Transitive",
-        "resolved": "4.0.0",
-        "contentHash": "19yf1A4OnyYMhcen5HCf5dK9nSmLgblyNt2QHDfVhugev99CnH7aC3/CZAxxGMqckSTZPHktQfhI1JzVja71ag==",
+        "resolved": "4.1.1",
+        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
         "dependencies": {
           "SerializerFoundation": "1.4.2"
         }
@@ -1208,7 +1208,7 @@
       "alpaca.markets": {
         "type": "Project",
         "dependencies": {
-          "MessagePack": "[4.0.0, )",
+          "MessagePack": "[4.1.1, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )"
         }
@@ -1276,8 +1276,8 @@
       },
       "MessagePack": {
         "type": "Transitive",
-        "resolved": "4.0.0",
-        "contentHash": "19yf1A4OnyYMhcen5HCf5dK9nSmLgblyNt2QHDfVhugev99CnH7aC3/CZAxxGMqckSTZPHktQfhI1JzVja71ag==",
+        "resolved": "4.1.1",
+        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
         "dependencies": {
           "SerializerFoundation": "1.4.2",
           "System.IO.Pipelines": "8.0.0"
@@ -1449,7 +1449,7 @@
       "alpaca.markets": {
         "type": "Project",
         "dependencies": {
-          "MessagePack": "[4.0.0, )",
+          "MessagePack": "[4.1.1, )",
           "Newtonsoft.Json": "[13.0.4, )",
           "Polly": "[8.9.1, )",
           "System.IO.Pipelines": "[10.0.16, )",
