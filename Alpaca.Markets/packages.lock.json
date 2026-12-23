@@ -16,9 +16,9 @@
       },
       "MessagePack": {
         "type": "Direct",
-        "requested": "[4.1.1, )",
-        "resolved": "4.1.1",
-        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
+        "requested": "[4.1.2, )",
+        "resolved": "4.1.2",
+        "contentHash": "8CsjMfy56ivujRm3bhJAZGHfDQOXRthGdKfq/ZmKLXOCK+qXUGwdZTvTwLknkDkZy6ux2j3iGZdtFjM8v0bYQA==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
           "SerializerFoundation": "1.4.2",
@@ -240,9 +240,9 @@
       },
       "MessagePack": {
         "type": "Direct",
-        "requested": "[4.1.1, )",
-        "resolved": "4.1.1",
-        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
+        "requested": "[4.1.2, )",
+        "resolved": "4.1.2",
+        "contentHash": "8CsjMfy56ivujRm3bhJAZGHfDQOXRthGdKfq/ZmKLXOCK+qXUGwdZTvTwLknkDkZy6ux2j3iGZdtFjM8v0bYQA==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
           "SerializerFoundation": "1.4.2",
@@ -440,9 +440,9 @@
       },
       "MessagePack": {
         "type": "Direct",
-        "requested": "[4.1.1, )",
-        "resolved": "4.1.1",
-        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
+        "requested": "[4.1.2, )",
+        "resolved": "4.1.2",
+        "contentHash": "8CsjMfy56ivujRm3bhJAZGHfDQOXRthGdKfq/ZmKLXOCK+qXUGwdZTvTwLknkDkZy6ux2j3iGZdtFjM8v0bYQA==",
         "dependencies": {
           "SerializerFoundation": "1.4.2",
           "System.Collections.Immutable": "8.0.0",
@@ -573,9 +573,9 @@
       },
       "MessagePack": {
         "type": "Direct",
-        "requested": "[4.1.1, )",
-        "resolved": "4.1.1",
-        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
+        "requested": "[4.1.2, )",
+        "resolved": "4.1.2",
+        "contentHash": "8CsjMfy56ivujRm3bhJAZGHfDQOXRthGdKfq/ZmKLXOCK+qXUGwdZTvTwLknkDkZy6ux2j3iGZdtFjM8v0bYQA==",
         "dependencies": {
           "SerializerFoundation": "1.4.2"
         }
@@ -633,9 +633,9 @@
       },
       "MessagePack": {
         "type": "Direct",
-        "requested": "[4.1.1, )",
-        "resolved": "4.1.1",
-        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
+        "requested": "[4.1.2, )",
+        "resolved": "4.1.2",
+        "contentHash": "8CsjMfy56ivujRm3bhJAZGHfDQOXRthGdKfq/ZmKLXOCK+qXUGwdZTvTwLknkDkZy6ux2j3iGZdtFjM8v0bYQA==",
         "dependencies": {
           "SerializerFoundation": "1.4.2",
           "System.IO.Pipelines": "8.0.0"
