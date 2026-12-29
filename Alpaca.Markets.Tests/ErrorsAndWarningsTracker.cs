@@ -2,7 +2,8 @@
 
 internal sealed class ErrorsAndWarningsTracker : IDisposable
 {
-    private static readonly TimeSpan _timeout = TimeSpan.FromMilliseconds(100);
+    // Upper bound only: the wait ends as soon as all events arrive, so keep it large enough for slow CI agents.
+    private static readonly TimeSpan _timeout = TimeSpan.FromSeconds(5);
 
     private readonly IStreamingClient _client;
 
@@ -58,13 +59,14 @@ internal sealed class ErrorsAndWarningsTracker : IDisposable
 
     private void handleError(Exception _)
     {
+        // Count first: removing the last participant releases the thread that asserts on counters.
+        Interlocked.Increment(ref _errors);
         _barrier.RemoveParticipant();
-        ++_errors;
     }
 
     private void handleWarning(String _)
     {
+        Interlocked.Increment(ref _warnings);
         _barrier.RemoveParticipant();
-        ++_warnings;
     }
 }
